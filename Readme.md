@@ -23,7 +23,7 @@ A wireless security lab implementation where an ESP32 creates a rogue access poi
 
 ### Login Page (Captive Portal)
 
-![Login Page](pict/loginpage.jpeg)
+<img src="pict/loginpage.jpeg" alt="Login Page" width="350">
 
 *Figure 1: Professional captive portal page shown to victims after connecting to the rogue AP*
 
